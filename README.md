@@ -35,6 +35,12 @@ Sitios: https://tvenados.uk · https://app.tvenados.uk · https://admin.tvenados
 La versión 1.5.23 promociona la precarga acotada del carrusel interno de
 Sagas desde LAB, sin cambiar el paquete productivo ni la firma Android.
 
+## Problemas frecuentes
+
+[Abrir índice de incidentes y guías de diagnóstico](docs/problemas-frecuentes/README.md).
+En una emergencia, compara primero síntomas y señales. Si coinciden, sigue la
+comprobación y corrección documentadas; si no, abre un diagnóstico nuevo.
+
 ## Seguridad
 
 Nunca publiques aquí el Recovery ZIP, firma Android, tokens, secretos, credenciales, archivos `.env`, datos familiares ni videos.
