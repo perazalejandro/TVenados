@@ -33,4 +33,12 @@ en Pendiente mientras el catálogo público ya responde, mide de nuevo bajo carg
 normal y registra cuánto tarda. No des la falla por cerrada con un solo 200 ni
 con el rótulo FULL del panel online.
 
+**Dónde revisar:** `panel-current.log` y `panel-current.err.log` comprueban el
+arranque de Node; `core-presence-current.log` distingue confirmación de Full de
+un tiempo de espera. En el servidor privado, `scanSections` debe compartir el
+trabajo en curso; al recorrer AM y PM debe reutilizar la carga base de
+`loadCustom247Channels`, sin cambiar el reloj ni el cálculo del desfase.
+No uses la respuesta de `/api/ping` como sustituto de `/api/health`,
+`/api/sections` o `/api/library`.
+
 **Cierre:** confirmación de Full en la APK y, cuando se autorice, prueba de reproducción en Sagas y 24/7. No extender la conclusión a IPTV en Core ni a un dispositivo no probado.
