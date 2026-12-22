@@ -4,23 +4,25 @@ Este GitHub público es únicamente el **mapa de emergencia**. El código privad
 
 ## Descarga oficial para Fire Stick
 
-[Descargar TVenados 1.5.41](https://tvenados.uk/TVenados.apk) · `com.tvenados.app` · versionCode `10594`.
+[Descargar TVenados 1.5.55](https://tvenados.uk/TVenados.apk) · `com.tvenados.app` · versionCode `10610`.
 
-El carrusel principal debe decir **TVenados**, sin «LAB». LAB es sólo para pruebas locales en PC; no se distribuye en este enlace. Usa este enlace y no los APK históricos del repositorio.
+El carrusel principal debe decir **TVenados**, sin «LAB». LAB no se distribuye en este enlace; el propietario conserva LAB.55 como prueba separada también en su Fire Stick. Usa este enlace y no los APK históricos del repositorio.
 
-SHA-256: `84F58C7F39D436CC9B261B5016B5DBF05900DE7AC8AAD96AD3FE83FD6EFA3C1C`
+SHA-256: `3DDD5F070F6FE2604BEC9E8B39C7A0E16A6197471DB8C0A55972FFDB69424858`
 
 ## Release actual
 
-- [Notas de TVenados 1.5.41](docs/tvenados-release-1.5.41.md)
-- Cambio principal: precarga y decodificación asíncrona de las cinco posiciones visibles del carrusel.
+- [Notas de TVenados 1.5.55](docs/tvenados-release-1.5.55.md)
+- Cambios: carrusel persistente centrado, tamaño visible de íconos estandarizado y TV Satelital con paginación izquierda/derecha sin bucle.
 - La centralidad, el índice y los cinco espacios visuales no cambiaron.
+
+TV Satelital fue aprovisionada y probada en la Fire Stick del propietario. Las instalaciones nuevas requieren su configuración privada; no hay credenciales del proveedor dentro del APK público.
 
 ## Si se pierde la laptop
 
 1. En una laptop Windows nueva inicia sesión en Gmail, Cloudflare, ChatGPT/Codex y GitHub.
 2. Abre https://admin.tvenados.uk → **Backup / Restore**.
-3. Confirma **LISTO**, **INTEGRIDAD SHA-256 COMPROBADA** y APK **1.5.41**.
+3. Confirma **LISTO**, **INTEGRIDAD SHA-256 COMPROBADA** y la versión real del Recovery Pack. La APK pública es **1.5.55**, pero este release no regeneró el paquete privado.
 4. Descarga **Recovery Pack**; el Backup JSON por sí solo no basta.
 5. Extrae el ZIP y abre su raíz en Codex. Lee `AGENTS.md`, `CODEX_SUMMARY.md`, `README_RESTORE.md` y `RECOVERY_MANIFEST.json`.
 6. Conecta la USB y restaura `D:\TVenados`. Nunca borres ni reorganices multimedia durante la recuperación.
