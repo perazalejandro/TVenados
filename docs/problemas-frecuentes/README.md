@@ -6,6 +6,7 @@ no un inventario de cambios ni un lugar para publicar datos privados.
 | ID | Síntoma | Registro |
 | --- | --- | --- |
 | TV-001 | Tras volver a encender la laptop, el panel local queda en Pendiente o la APK en Core aunque el panel online diga FULL | [Arranque parcial: la biblioteca no responde a tiempo](TV-001-arranque-full.md) |
+| TV-002 | El origen Full responde 502 y la reproducción IPTV desde Core queda cargando en Fire Stick | [Origen Full fuera de línea y HLS sin reproducción](TV-002-full-origin-502-y-core-hls.md) |
 
 ## Cómo usarlo en una emergencia
 
